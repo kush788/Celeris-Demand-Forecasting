@@ -1,0 +1,246 @@
+{
+    "origins": [
+        "2023-10-01",
+        "2024-10-01",
+        "2025-10-01"
+    ],
+    "validation_months_per_origin": 12,
+    "hybrid_zero_threshold": 0.1,
+    "feature_policy": "FINAL_POLICY_NO_MACRO_EVENTS_RETROSPECTIVE_EOL_CUSTOMER_CHANNEL",
+    "excluded_features": [
+        "Auto_Production_YoY_Pct",
+        "Customer_Name",
+        "EV_Adoption_Index",
+        "Fuel_Price_Index",
+        "ISM_Manufacturing_PMI",
+        "Industrial_Util_Rate_Pct",
+        "Lifecycle_Status",
+        "New_Vehicle_Orders_Index",
+        "Raw_Material_Cost_Index",
+        "Sales_Channel",
+        "Vehicle_Inventory_Days",
+        "event_announcement_count",
+        "event_corporate_count",
+        "event_customer_event_count",
+        "event_disruption_count",
+        "event_holiday_count",
+        "event_logistics_count",
+        "event_market_entry_count",
+        "event_marketing_count",
+        "event_price_change_count",
+        "event_supply_constraint_count",
+        "event_system_count"
+    ],
+    "total_prediction_rows": 107353,
+    "origin_metrics": [
+        {
+            "Origin": "2023-10",
+            "Pair_Type": "COLD_START",
+            "Method": "RECURSIVE",
+            "Rows": 660,
+            "MAE": 987.0996261134292,
+            "RMSE": 1043.3635819648919,
+            "WAPE_pct": 3688.2119182227316,
+            "Bias": 651485.7532348633
+        },
+        {
+            "Origin": "2023-10",
+            "Pair_Type": "COLD_START",
+            "Method": "HYBRID",
+            "Rows": 660,
+            "MAE": 987.0996261134292,
+            "RMSE": 1043.3635819648919,
+            "WAPE_pct": 3688.2119182227316,
+            "Bias": 651485.7532348633
+        },
+        {
+            "Origin": "2023-10",
+            "Pair_Type": "ESTABLISHED",
+            "Method": "RECURSIVE",
+            "Rows": 34557,
+            "MAE": 23.02134979707739,
+            "RMSE": 81.08696348933427,
+            "WAPE_pct": 47.098947010131624,
+            "Bias": 57638.10107992403
+        },
+        {
+            "Origin": "2023-10",
+            "Pair_Type": "ESTABLISHED",
+            "Method": "HYBRID",
+            "Rows": 34557,
+            "MAE": 20.298091708975267,
+            "RMSE": 73.0124919067639,
+            "WAPE_pct": 41.527484453982225,
+            "Bias": -201866.07073183078
+        },
+        {
+            "Origin": "2023-10",
+            "Pair_Type": "ESTABLISHED",
+            "Method": "HISTORICAL_MEDIAN",
+            "Rows": 34557,
+            "MAE": 25.453410307607722,
+            "RMSE": 78.88083117469526,
+            "WAPE_pct": 52.07465391353152,
+            "Bias": -423385.5
+        },
+        {
+            "Origin": "2024-10",
+            "Pair_Type": "COLD_START",
+            "Method": "RECURSIVE",
+            "Rows": 480,
+            "MAE": 1074.9727162361146,
+            "RMSE": 1137.445413313165,
+            "WAPE_pct": 4247.155352649065,
+            "Bias": 515986.90379333496
+        },
+        {
+            "Origin": "2024-10",
+            "Pair_Type": "COLD_START",
+            "Method": "HYBRID",
+            "Rows": 480,
+            "MAE": 1074.9727162361146,
+            "RMSE": 1137.445413313165,
+            "WAPE_pct": 4247.155352649065,
+            "Bias": 515986.90379333496
+        },
+        {
+            "Origin": "2024-10",
+            "Pair_Type": "ESTABLISHED",
+            "Method": "RECURSIVE",
+            "Rows": 35471,
+            "MAE": 25.53515364980969,
+            "RMSE": 105.25390266532746,
+            "WAPE_pct": 51.368342451618,
+            "Bias": 275438.49028672045
+        },
+        {
+            "Origin": "2024-10",
+            "Pair_Type": "ESTABLISHED",
+            "Method": "HYBRID",
+            "Rows": 35471,
+            "MAE": 19.91277268934848,
+            "RMSE": 99.67581544663828,
+            "WAPE_pct": 40.05795855766477,
+            "Bias": -175150.0686444887
+        },
+        {
+            "Origin": "2024-10",
+            "Pair_Type": "ESTABLISHED",
+            "Method": "HISTORICAL_MEDIAN",
+            "Rows": 35471,
+            "MAE": 25.652490767105522,
+            "RMSE": 104.82012315381472,
+            "WAPE_pct": 51.60438619375475,
+            "Bias": -440654.5
+        },
+        {
+            "Origin": "2025-10",
+            "Pair_Type": "COLD_START",
+            "Method": "RECURSIVE",
+            "Rows": 96,
+            "MAE": 871.7375585238138,
+            "RMSE": 930.7737010172268,
+            "WAPE_pct": 4978.394147429276,
+            "Bias": 83686.80561828613
+        },
+        {
+            "Origin": "2025-10",
+            "Pair_Type": "COLD_START",
+            "Method": "HYBRID",
+            "Rows": 96,
+            "MAE": 871.7375585238138,
+            "RMSE": 930.7737010172268,
+            "WAPE_pct": 4978.394147429276,
+            "Bias": 83686.80561828613
+        },
+        {
+            "Origin": "2025-10",
+            "Pair_Type": "ESTABLISHED",
+            "Method": "RECURSIVE",
+            "Rows": 36089,
+            "MAE": 37.79657108341056,
+            "RMSE": 123.7599194216183,
+            "WAPE_pct": 78.73331173594899,
+            "Bias": 702988.9353016661
+        },
+        {
+            "Origin": "2025-10",
+            "Pair_Type": "ESTABLISHED",
+            "Method": "HYBRID",
+            "Rows": 36089,
+            "MAE": 21.39555721110793,
+            "RMSE": 91.28379964204375,
+            "WAPE_pct": 44.56867454851906,
+            "Bias": 2035.4270744193345
+        },
+        {
+            "Origin": "2025-10",
+            "Pair_Type": "ESTABLISHED",
+            "Method": "HISTORICAL_MEDIAN",
+            "Rows": 36089,
+            "MAE": 24.222685582864585,
+            "RMSE": 89.4544772555673,
+            "WAPE_pct": 50.457811394288655,
+            "Bias": -365601.5
+        }
+    ],
+    "aggregate_metrics": [
+        {
+            "Pair_Type": "COLD_START",
+            "Method": "RECURSIVE",
+            "Rows": 1236,
+            "MAE": 1012.2649374162495,
+            "RMSE": 1072.857613314876,
+            "WAPE_pct": 3972.6915051961782,
+            "Bias": 1251159.4626464844
+        },
+        {
+            "Pair_Type": "COLD_START",
+            "Method": "HYBRID",
+            "Rows": 1236,
+            "MAE": 1012.2649374162495,
+            "RMSE": 1072.857613314876,
+            "WAPE_pct": 3972.6915051961782,
+            "Bias": 1251159.4626464844
+        },
+        {
+            "Pair_Type": "ESTABLISHED",
+            "Method": "RECURSIVE",
+            "Rows": 106117,
+            "MAE": 28.886480713544547,
+            "RMSE": 105.1343039901448,
+            "WAPE_pct": 59.12130172271767,
+            "Bias": 1036065.5266683106
+        },
+        {
+            "Pair_Type": "ESTABLISHED",
+            "Method": "HYBRID",
+            "Rows": 106117,
+            "MAE": 20.542527393750408,
+            "RMSE": 88.83034087497673,
+            "WAPE_pct": 42.04392263068741,
+            "Bias": -374980.71230190014
+        },
+        {
+            "Pair_Type": "ESTABLISHED",
+            "Method": "HISTORICAL_MEDIAN",
+            "Rows": 106117,
+            "MAE": 25.101402225845057,
+            "RMSE": 91.7621946862878,
+            "WAPE_pct": 51.37446784791748,
+            "Bias": -1229641.5
+        }
+    ],
+    "established_pair_count_by_origin": {
+        "2023-10": 2910,
+        "2024-10": 2987,
+        "2025-10": 3040
+    },
+    "pair_level_results": {
+        "pairs": 8937,
+        "hybrid_wins": 3835,
+        "hybrid_losses": 2701,
+        "ties": 2401,
+        "routed_to_median": 6536
+    }
+}

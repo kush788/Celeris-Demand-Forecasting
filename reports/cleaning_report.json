@@ -1,0 +1,24 @@
+{
+  "input_rows": 248248,
+  "rows_after_record_id_deduplication": 244566,
+  "duplicate_record_id_rows_removed": 3682,
+  "missing_units_before_inference": 3588,
+  "units_inferred_from_revenue_and_price": 2589,
+  "missing_units_after_inference": 999,
+  "missing_revenue_before_recalculation": 380,
+  "revenue_values_recalculated": 0,
+  "invalid_dates": 0,
+  "out_of_scope_dates": 30,
+  "rows_with_missing_business_key": 942,
+  "rows_with_missing_target": 999,
+  "clean_rows": 242599,
+  "quarantined_rows": 1967,
+  "duplicate_date_sku_region_keys_in_clean": 0,
+  "duplicate_stockout_keys": 0,
+  "notes": [
+    "Invalid and out-of-scope dates are quarantined for review.",
+    "Missing regions are not guessed.",
+    "Missing units are inferred only from near-integer Revenue / Price.",
+    "Stockout demand reconstruction is a separate next stage."
+  ]
+}

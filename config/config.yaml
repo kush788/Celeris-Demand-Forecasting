@@ -1,0 +1,24 @@
+project:
+  name: celeris-demand-forecasting
+  random_seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  features: data/features
+  forecasts: data/forecasts
+  reports: reports
+  models: models
+
+data:
+  date_column: Date
+  target_column: Units_Sold
+  key_columns: [Date, SKU_ID, Region]
+  forecast_start: "2026-11"
+  forecast_end: "2028-05"
+
+validation:
+  expected_train_rows: 248248
+  expected_test_rows: 58219
+  expected_submission_rows: 58219
